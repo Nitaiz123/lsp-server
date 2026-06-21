@@ -1,0 +1,4 @@
+nova-lsp
+*.test
+*.out
+.DS_Store
